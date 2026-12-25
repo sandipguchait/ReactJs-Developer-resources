@@ -36,6 +36,9 @@
 - [The Gatsby masterClass| Reed Barger](https://www.udemy.com/the-gatsby-masterclass/) :heavy_dollar_sign:
 - [Serverless Stack (React & Aws )| ServerLess Stack](https://serverless-stack.com/) :heavy_dollar_sign:
 
+###### JSON (short written references)
+- [Common JSON Parse Errors and How to Fix Them | BestJSON](https://bestjson.com/learn/fix-json-parse-errors) - Free written reference for quotes, commas, escaping, and reviewing repairs in saved API responses.
+
 AWS Courses Coming Soon:--
 
 ## This was Pretty much it from my side, if you have any other courses you want to add you are very much welcomed to do so.
